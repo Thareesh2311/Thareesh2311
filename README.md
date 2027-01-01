@@ -1,7 +1,10 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Thareesh2311/Thareesh2311/main/banner.svg" alt="Thareesh Kumar Banner"/>
+<<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Thareesh2311/Thareesh2311/main/banner.svg?v=2"
+    alt="Thareesh Kumar Banner"
+    width="100%"
+  />
 </p>
-
 <h1 align="center">Hey there! I'm Thareesh Kumar 👋</h1>
 
 <p align="center">
