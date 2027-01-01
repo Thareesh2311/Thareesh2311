@@ -1,133 +1,299 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Thareesh2311/Thareesh2311/main/banner.svg" alt="Thareesh Kumar Banner"/>
-</p>
 
-<h1 align="center">Hi there, I'm Thareesh Kumar 👋</h1>
-<p align="center">
-🎓 B.Tech Student @ Malla Reddy University, Hyderabad&nbsp;&nbsp;|&nbsp;&nbsp;
-💻 Java Full-Stack Developer&nbsp;&nbsp;|&nbsp;&nbsp;
-📊 Data Science Enthusiast
-</p>
+
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/Thareesh2311/Thareesh2311/main/banner.svg](https://raw.githubusercontent.com/Thareesh2311/Thareesh2311/main/banner.svg)" alt="Thareesh Kumar Banner"/> \</p>
+
+\<h1 align="center">Hey there! I'm Thareesh Kumar 👋\</h1>
+
+\<p align="center">
+&#x20; \<b>Python Full-Stack Developer | AI/ML Enthusiast | Software Developer\</b>
+\</p>
+
+\<p align="center">
+&#x20; 🎓 B.Tech Data Science Student (2023–2027) \<br/>
+&#x20; 📍 Hyderabad, India \<br/>
+&#x20; 💡 Building applications that solve real-world problems
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/Thareesh2311](https://github.com/Thareesh2311)">
+&#x20;   \<img src="[https://komarev.com/ghpvc/?username=Thareesh2311&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Thareesh2311\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile views"/>
+&#x20; \</a>
+\</p>
+
 ---
-## 👨‍💻 About Me
 
-I'm a **Java Full-Stack Developer and Data Science enthusiast** with strong foundations in core programming, MERN stack development, and analytical problem-solving. I enjoy turning ideas into real-world applications and extracting insights from data.
+## 👨‍💻 A Little About Me
 
-- 🔭 Currently working on **Full-Stack & Data Science projects**
-- 🌱 Currently learning **Advanced DSA, Machine Learning & System Design**
-- 👯 Looking to collaborate on **Open Source & Real-World Projects**
-- 💬 Ask me about **Java, React, Python, Data Science**
-- 📍 Hyderabad, India
+I'm a final-year B.Tech Data Science student who enjoys building software, exploring AI technologies, and understanding how things work behind the scenes.
+
+My interests lie at the intersection of **Full-Stack Development, Artificial Intelligence, Machine Learning, and Generative AI**.
+
+I started by exploring different areas of development and gradually moved towards building applications involving intelligent systems, automation, document understanding, and personalized recommendations.
+
+I believe in learning by building. Every project gives me an opportunity to understand a new concept, experiment with technologies, and improve my engineering skills.
+
+- 🔭 Currently focusing on **Python Full-Stack Development**
+- 🌱 Learning **Django, REST APIs, SQL, Advanced DSA and System Design**
+- 🤖 Exploring **LLMs, RAG, Agentic AI and Multi-Agent Systems**
+- 💻 Experienced in building applications using **React, Node.js and MongoDB**
+- 🧠 Interested in solving real-world problems through software and AI
+- 🤝 Open to collaborating on meaningful projects and open-source contributions
+
 ---
 
+## 🛠️ Technologies & Tools
 
-## 🛠️ Tech Stack
+### Programming Languages
 
-**Languages**
-<p><img src="https://skillicons.dev/icons?i=java,python,javascript,c,cpp,sql" /></p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,javascript,c,cpp,sql](https://skillicons.dev/icons?i=python,java,javascript,c,cpp,sql)" />
+\</p>
 
-**Web & Backend**
-<p><img src="https://skillicons.dev/icons?i=react,nodejs,django,mongodb,html,css" /></p>
+### Frontend Development
 
-**Data Science & Tools**
-<p><img src="https://skillicons.dev/icons?i=python,git,github,vscode" /></p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,vite](https://skillicons.dev/icons?i=html,css,react,vite)" />
+\</p>
 
-**Libraries:** NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn
+### Backend & Databases
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=django,nodejs,express,mongodb,mysql,sqlite](https://skillicons.dev/icons?i=django,nodejs,express,mongodb,mysql,sqlite)" />
+\</p>
+
+### AI, Machine Learning & Data Science
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" />
+\</p>
+
+- NumPy and Pandas
+- Matplotlib and Seaborn
+- Scikit-learn
+- Natural Language Processing (NLP)
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Agentic AI and Multi-Agent Systems
+- Embeddings and Semantic Search
+
+### Development Tools
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,linux](https://skillicons.dev/icons?i=git,github,vscode,postman,linux)" />
+\</p>
+
+---
+
+## 🚀 Featured Projects
+
+These are some of the projects I've worked on, covering full-stack development, AI-powered applications, and intelligent automation.
+
+### 🧠 1. ResearchX AI
+
+**Autonomous Multi-Agent Research Assistant**
+
+An AI-powered research assistant designed to automate technology and software engineering research using Large Language Models and multi-agent collaboration.
+
+**What I'm building:**
+
+- Multi-agent architecture for dividing research responsibilities.
+- Research automation using specialized AI agents.
+- Retrieval-Augmented Generation (RAG) for context-aware responses.
+- Persistent memory for retaining useful research context.
+- Fact-checking and research validation.
+- Structured research outputs with relevant information.
+
+**Focus:** Python · Agentic AI · Multi-Agent Systems · LLMs · RAG · Persistent Memory
+
+**Status:** Under Development
+
+---
+
+### 🎯 2. AI Skill Gap Analyzer
+
+**AI-Powered Career Readiness & Skill Assessment Platform**
+
+An application that helps users understand the gap between their existing skills and the requirements of their target job roles.
+
+**Key features:**
+
+- Resume upload and analysis.
+- Skill extraction and comparison with job requirements.
+- Identification of matching and missing skills.
+- Job readiness scoring.
+- Skill assessments and knowledge evaluation.
+- Personalized learning resource recommendations.
+- Resume improvement suggestions.
+
+**Tech Stack:** React · Node.js · Express · MongoDB · Python · FastAPI · NLP · AI
+
+**Status:** V1 Developed and Deployed | V2 Under Development
+
+---
+
+### 💼 3. InternMatch AI
+
+**AI-Powered Internship Recommendation & Resume Optimization**
+
+A platform designed to help students discover relevant internship opportunities based on their resumes, skills, and interests.
+
+**Key features:**
+
+- Resume upload and information extraction.
+- AI-assisted resume analysis.
+- Internship discovery through external job sources.
+- Resume-to-internship matching.
+- Relevance scoring and recommendation ranking.
+- Saved internships and application tracking.
+
+**Tech Stack:** Python · React · Node.js · MongoDB · NLP · Embeddings · Vector Search
+
+**Status:** Developed
+
+---
+
+### ⚡ 4. SmartCompiler
+
+**AI-Assisted Online Code Compiler**
+
+A browser-based coding platform that allows users to write and execute programs while receiving AI-assisted explanations.
+
+**Key features:**
+
+- Online code editor.
+- Support for Python, JavaScript, C and C++.
+- Java execution through an external execution service.
+- AI-powered code explanations.
+- Error understanding and debugging assistance.
+- Interactive coding experience.
+
+**Tech Stack:** React · Node.js · Express · Groq AI · Monaco Editor · Vite
+
+**Status:** Developed
+
+---
+
+### 🌱 5. CropScan AI
+
+**AI-Powered Crop Leaf Disease Detection**
+
+A mobile application concept focused on identifying crop leaf diseases using AI-based image analysis.
+
+**Planned capabilities:**
+
+- Crop leaf image analysis.
+- Disease identification.
+- Multilingual user experience.
+- Voice-guided assistance.
+- Farmer-friendly information and recommendations.
+
+**Focus:** Artificial Intelligence · Machine Learning · Image Processing · Mobile Development
+
+**Status:** Development and improvement in progress
+
+---
+
+### 🚗 6. AutoPulse
+
+**Sentiment Analysis of Used Car Reviews**
+
+An NLP and Machine Learning project that analyzes customer reviews related to Cars24 and Spinny.
+
+**Key features:**
+
+- Review collection from Trustpilot and Google Play Store.
+- Text cleaning and preprocessing.
+- Tokenization and lemmatization.
+- Exploratory Data Analysis.
+- TF-IDF feature extraction.
+- Sentiment classification using multiple ML algorithms.
+- Model evaluation using Accuracy, Precision, Recall, F1-Score and Confusion Matrix.
+
+**Tech Stack:** Python · Pandas · NumPy · NLP · Scikit-learn · Matplotlib · Seaborn
+
+**Status:** Completed
 
 ---
 
 ## 💼 Experience
 
-### 📊 Data Science Intern — *iStudio*
-**Aug 2025 – Jan 2026 | Hyderabad**
-- Data cleaning, preprocessing & EDA using Python & Pandas
-- Built predictive models & feature engineering pipelines
-- Created analytical dashboards and reports
+### Data Science Intern — Internship Studio
 
----
+**August 2025 – February 2026 | Hyderabad**
 
-## 📌 Featured Projects
-
-### 🧠 AutoPulse — Sentiment Analysis of Used Car Reviews
-End-to-end **NLP and Machine Learning** project analyzing customer reviews of **Cars24 and Spinny**.
-- Collected reviews from **Trustpilot** and **Google Play Store**, unified into a single dataset
-- Performed text preprocessing, tokenization, lemmatization, EDA, and feature engineering
-- Implemented **TF-IDF** feature extraction and trained multiple ML models for sentiment classification
-- Compared Positive/Negative/Neutral sentiment across platforms
-- Evaluated models using Accuracy, Precision, Recall, F1-Score, and Confusion Matrix
-
-### 🚗 Car Rental System (Safe-Drive)
-Full-stack rental management platform.
-**Tech:** React, Django · Customer & vehicle management · Expense tracking and monthly revenue analytics
-
-### ⚡ Electric Billing System (Power Portal)
-Automated electricity billing platform.
-**Tech:** React, Node.js, MongoDB · Automated bill generation & energy usage tracking
-
-### 🧠 Online Code Compiler
-Real-time code execution platform.
-**Tech:** React, Node.js · Supports C++, Java, Python
+- Worked with Python and Pandas for data cleaning and preprocessing.
+- Explored datasets through Exploratory Data Analysis.
+- Practiced feature engineering and predictive modelling.
+- Worked on analytical insights and data visualization.
 
 ---
 
 ## 🎓 Education
 
-**Bachelor of Technology (B.Tech)**
-📍 Malla Reddy University, Hyderabad
-📅 2023 – 2027
-📊 CGPA: **7.84**
+**Bachelor of Technology – Data Science**
+
+Malla Reddy University, Hyderabad
+
+2023 – 2027
+
+**CGPA:** 7.84
 
 ---
 
-## 🏆 Achievements & Certifications
+## 🏆 Certifications & Achievements
 
-- 🏅 Microsoft Data Science Certified
-- 🏅 Deloitte Data Analytics Job Simulation
-- ⭐ Consistent Learner & Project Builder
-
----
-
-## 📊 Stats & Coding Profiles
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Thareesh2311&theme=tokyonight&hide_border=true" height="160"/>
-</p>
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/thareesh_19?theme=dark&font=Karma&ext=contest" />
-</p>
-
-<p align="center">
-  <img src="https://hackerrank-stats.vercel.app/api?username=gattithareeshku1&theme=dark" />
-</p>
-
-<p align="center">
-  <img src="https://codechef-readme-stats.vercel.app/api?username=band_trek_64&theme=dark" />
-</p>
-
-| Platform | Profile |
-|---|---|
-| LeetCode | https://leetcode.com/u/thareesh_19/ |
-| HackerRank | https://www.hackerrank.com/profile/gattithareeshku1 |
-| CodeChef | https://www.codechef.com/users/band_trek_64 |
+- Microsoft Data Science Certification
+- Deloitte Data Analytics Job Simulation
+- Developed multiple full-stack and AI-powered projects.
+- Continuously exploring new technologies through hands-on development.
 
 ---
 
-## 🏷️ Badges
-![Java](https://img.shields.io/badge/Java-Expert-0d1117?style=for-the-badge&logo=openjdk&logoColor=orange)
-![React](https://img.shields.io/badge/React-Developer-0d1117?style=for-the-badge&logo=react&logoColor=61dafb)
-![Python](https://img.shields.io/badge/Python-Data%20Science-0d1117?style=for-the-badge&logo=python&logoColor=yellow)
-![Django](https://img.shields.io/badge/Django-Backend-0d1117?style=for-the-badge&logo=django&logoColor=green)
-![MongoDB](https://img.shields.io/badge/MongoDB-Database-0d1117?style=for-the-badge&logo=mongodb&logoColor=green)
+## 📊 GitHub & Coding Activity
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com/?user=Thareesh2311&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=Thareesh2311\&theme=tokyonight\&hide_border=true)" height="160"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Thareesh2311&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Thareesh2311\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="160"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Thareesh2311&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Thareesh2311\&layout=compact\&theme=tokyonight\&hide_border=true)" height="160"/>
+\</p>
+
+### Coding Profiles
+
+| Platform   | Profile                                                                 |
+| ---------- | ----------------------------------------------------------------------- |
+| LeetCode   | [thareesh_19](https://leetcode.com/u/thareesh_19/)                      |
+| HackerRank | [gattithareeshku1](https://www.hackerrank.com/profile/gattithareeshku1) |
+| CodeChef   | [band_trek_64](https://www.codechef.com/users/band_trek_64)             |
 
 ---
 
-## 🌐 Connect With Me
+## 🌐 Let's Connect
 
-- 📧 Email: **gattithareeshkumar@gmail.com**
-- 💼 LinkedIn: https://www.linkedin.com/in/thareesh-kumar-9484062a4
-- 🐙 GitHub: https://github.com/Thareesh2311
+\<p>
+&#x20; \<a href="mailto\:gattithareeshkumar\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/thareesh-kumar-9484062a4](https://www.linkedin.com/in/thareesh-kumar-9484062a4)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Thareesh2311](https://github.com/Thareesh2311)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
 
 ---
 
-<p align="center"><i>⚡ I love converting ideas → code and data → insights 🚀</i></p>
+\<p align="center">
+&#x20; \<i>Learning something new, building something useful, and getting better with every project.\</i>
+\</p>
+
+\<p align="center">
+&#x20; \<b>Code. Learn. Build. Improve. Repeat. 🚀\</b>
+\</p>
+
