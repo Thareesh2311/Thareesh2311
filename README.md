@@ -1,4 +1,4 @@
-<<p align="center">
+<p align="center">
   <img
     src="https://raw.githubusercontent.com/Thareesh2311/Thareesh2311/main/banner.svg?v=2"
     alt="Thareesh Kumar Banner"
