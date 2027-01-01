@@ -275,25 +275,11 @@ Malla Reddy University, Hyderabad
 
 ## 🌐 Let's Connect
 
-\<p>
-&#x20; \<a href="mailto\:gattithareeshkumar\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/thareesh-kumar-9484062a4](https://www.linkedin.com/in/thareesh-kumar-9484062a4)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Thareesh2311](https://github.com/Thareesh2311)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
+\<p>   \<a href="mailto\:gattithareeshkumar\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/thareesh-kumar-9484062a4](https://www.linkedin.com/in/thareesh-kumar-9484062a4)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/Thareesh2311](https://github.com/Thareesh2311)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Learning something new, building something useful, and getting better with every project.\</i>
-\</p>
+\<p align="center">   \<i>Learning something new, building something useful, and getting better with every project.\</i> \</p>
 
-\<p align="center">
-&#x20; \<b>Code. Learn. Build. Improve. Repeat. 🚀\</b>
-\</p>
+\<p align="center">   \<b>Code. Learn. Build. Improve. Repeat. 🚀\</b> \</p>
 
